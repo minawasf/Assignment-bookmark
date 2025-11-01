@@ -1,0 +1,135 @@
+body{
+    background-color: #F7ECDE;
+}
+body::selection{
+        background-color: #fec260;
+       color: #352e28;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: 500px;
+    line-height: 60px;
+    font-family:" Pacifico", cursive;
+    color: #352e28;
+    
+}
+h1::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 25%;
+    left: 0;
+    bottom: 10px;
+    background-color: #fec260;
+    transition: height 350ms;
+    z-index: -1;
+    transition: all .5s;
+
+}
+h1:hover::before{
+    height: 50%;
+}
+.bookmark-body h2{
+    font-family: "Righteous", cursive;
+    font-size: 25px;
+    font-weight: 500;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.form-control:focus{
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    border-color: #FEC260;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem #fec16056;
+}
+.bookmark-body .btn{
+    background-color: #d1512d;
+    color: #fff;
+}
+.bookmark-body .btn:hover:focus{
+    background-color: #F7ECDE;
+    border: solid 1px black;
+    color: black;
+}
+.bookmark-body .btn:hover{
+    color: #fff;
+    background-color: #bb4120;
+}
+.bookmark-body::before{
+    content: "";
+    border: 2px dotted rgba(0, 0, 0, 0.671) ;
+    position: absolute;
+    width: 100%;
+    top: 200px;
+
+}
+.btn.btn-visit{
+    background-color: #9eb23b ;
+    color: #fff;
+}
+.btn.btn-visit:hover{
+    background-color: #6e8018;
+    color: #fff;
+}
+.btn.btn-visit:hover:focus{
+    background-color: #fff;
+    border: solid 1px black;
+    color: black;
+}
+.btn.btn-delete{
+    background-color: #eb1d36 ;
+    color: #fff;
+}
+.btn.btn-delete:hover{
+    background-color: #d30820;
+    color: #fff;
+    border: 1px solid #ba081d;
+}
+.btn.btn-delete:hover:focus{
+    background-color: #fff;
+    border: solid 1px black;
+    color: black;
+}
+.box-info{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #847e766e;
+}
+.box-conent {
+    width: 500px;
+    z-index: 10;
+}
+.rounded-circle.circle1{
+    background-color: #F15F5D;
+    width: 22px;
+    height: 22px;
+}
+.rounded-circle.circle2{
+    background-color: #FEBE2E;
+    width: 22px;
+    height: 22px;
+}
+.rounded-circle.circle3{
+    background-color: #4DB748;
+    width: 22px;
+    height: 22px;
+}
+.box-conent p {
+    font-family: "Bree Serif", serif;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 27px;
+    color: #352e28;
+}
+.rules li {
+    font-size: 18px;
+    padding-top: 10px;
+}
+.rules i {
+    color: #bb4120;
+    padding-right:20px  !important;
+}
